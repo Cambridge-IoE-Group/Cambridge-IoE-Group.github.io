@@ -413,6 +413,7 @@ nav_order: 2
 
 <!-- Ordering: reverse-chronological by submission date (newest submissions at the top), mirroring the CXC publications page. -->
 <ol class="pubs" reversed>
+  <li>H. Wang, G. Liu, and O. B. Akan, "Passive Multistatic Sensing With Scheduled LEO Satellite Downlinks: Reference Interference and Illumination Diversity," submitted to <strong>IEEE Transactions on Aerospace and Electronic Systems</strong>, December 2026.</li>
   <li>L. Cao, Y. Yang, Z. Gong, H. Wang, L. Zhang, and O. B. Akan, "Adaptive Latency-Power Prioritization with RIS-Aided Multi-Hop Multi-Path Sidelink in 6G V2X," submitted to <strong>IEEE Transactions on Green Communications and Networking</strong>, November 2026.</li>
   <li>Z. Zhang and O. B. Akan, "Dual-Functional FMCW Waveform and Hybrid Beam Design for Terahertz Space Debris Sensing and Inter-Satellite Communications," submitted to <strong>IEEE Transactions on Communications</strong>, November 2026.</li>
   <li>S. Zhang and O. B. Akan, "A Particle-Based Multiuser Communication with a Budget Limit," submitted to <strong>IEEE Transactions on Communications</strong>, November 2026.</li>

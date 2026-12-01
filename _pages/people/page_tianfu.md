@@ -52,17 +52,18 @@ Houtianfu Wang (Tiff) joined University of Cambridge as a Ph.D. student in 2024.
 
 <h3>Submitted Papers</h3>
 
-1. L. Cao, Y. Yang, Z. Gong, H. Wang, L. Zhang, and O. B. Akan, “Adaptive Latency-Power Prioritization with RIS-Aided Multi-Hop Multi-Path Sidelink in 6G V2X,” submitted to IEEE Transactions on Green Communications and Networking, November 2026.
-2. Z. Gong, Z. Liu, H. Wang, O. T. Baydas, L. Cao, X. Xu, and O. B. Akan, “StarMind: Challenges and Opportunities in Orbital Computing,” submitted to IEEE Communications Magazine, October 2026.
-3. O. T. Baydas, H. Wang, H. Dong, and O. B. Akan, “Scintillation Channel Neural Operator for Ionospheric Disturbances on Space-Earth Communication Links,” submitted to IEEE Transactions on Communications, October 2026.
-4. H. Wang, L. Cao, and O. B. Akan, “QoS-Aware Beamformer Selection for LEO Satellite Rainbow Uplinks,” submitted to IEEE Transactions on Communications, October 2026.
-5. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, “Active–Passive Spectrum Coexistence via Power Textures for Astronomical-Signal Identifiability,” submitted to IEEE Transactions on Wireless Communications, August 2026.
-6. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, “Fence-and-Flash: Sequential ISAC for Probabilistic LEO Debris Characterization over Inter-Satellite Links,” submitted to IEEE Transactions on Wireless Communications, August 2026.
-7. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, “Deadline-Bound Finite-Object Delivery over Intermittent LEO Satellite Contact Plans under Residual-Service Accounting,” submitted to IEEE Transactions on Mobile Computing, June 2026.
-8. H. Cai, K. Li, H. Wang, H. Dong, Y. Li, F. Dressler, and O. B. Akan, “Graph Representation Learning Augmented Model Manipulation on Federated Fine-Tuning of LLMs,” submitted to IEEE Transactions on Network Science and Engineering, 2026.
-9. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, “Rain Rate Estimation Bounds and Weather-Adaptive Pilot Allocation for LEO Satellite ISAC,” submitted to IEEE Transactions on Wireless Communications, April 2026.
-10. H. Wang and O. B. Akan, “Edge-Side Fingerprints of Service Tiering and Quota Throttling in Starlink,” submitted to IEEE Networking Letters, February 2026.
-11. H. Wang and O. B. Akan, “Physics-Informed CSI Prediction for Reliable NTN-assisted IoT Services in Congested Orbits,” submitted to IEEE Internet of Things Journal, 2025.
-12. H. Cai, H. Wang, H. Dong, O. B. Akan, “Semantic Communication for the Internet of Space: New Architecture, Challenges, and Future Vision,” 2025.
+1. H. Wang, G. Liu, and O. B. Akan, “Passive Multistatic Sensing With Scheduled LEO Satellite Downlinks: Reference Interference and Illumination Diversity,” submitted to IEEE Transactions on Aerospace and Electronic Systems, December 2026.
+2. L. Cao, Y. Yang, Z. Gong, H. Wang, L. Zhang, and O. B. Akan, “Adaptive Latency-Power Prioritization with RIS-Aided Multi-Hop Multi-Path Sidelink in 6G V2X,” submitted to IEEE Transactions on Green Communications and Networking, November 2026.
+3. Z. Gong, Z. Liu, H. Wang, O. T. Baydas, L. Cao, X. Xu, and O. B. Akan, “StarMind: Challenges and Opportunities in Orbital Computing,” submitted to IEEE Communications Magazine, October 2026.
+4. O. T. Baydas, H. Wang, H. Dong, and O. B. Akan, “Scintillation Channel Neural Operator for Ionospheric Disturbances on Space-Earth Communication Links,” submitted to IEEE Transactions on Communications, October 2026.
+5. H. Wang, L. Cao, and O. B. Akan, “QoS-Aware Beamformer Selection for LEO Satellite Rainbow Uplinks,” submitted to IEEE Transactions on Communications, October 2026.
+6. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, “Active–Passive Spectrum Coexistence via Power Textures for Astronomical-Signal Identifiability,” submitted to IEEE Transactions on Wireless Communications, August 2026.
+7. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, “Fence-and-Flash: Sequential ISAC for Probabilistic LEO Debris Characterization over Inter-Satellite Links,” submitted to IEEE Transactions on Wireless Communications, August 2026.
+8. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, “Deadline-Bound Finite-Object Delivery over Intermittent LEO Satellite Contact Plans under Residual-Service Accounting,” submitted to IEEE Transactions on Mobile Computing, June 2026.
+9. H. Cai, K. Li, H. Wang, H. Dong, Y. Li, F. Dressler, and O. B. Akan, “Graph Representation Learning Augmented Model Manipulation on Federated Fine-Tuning of LLMs,” submitted to IEEE Transactions on Network Science and Engineering, 2026.
+10. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, “Rain Rate Estimation Bounds and Weather-Adaptive Pilot Allocation for LEO Satellite ISAC,” submitted to IEEE Transactions on Wireless Communications, April 2026.
+11. H. Wang and O. B. Akan, “Edge-Side Fingerprints of Service Tiering and Quota Throttling in Starlink,” submitted to IEEE Networking Letters, February 2026.
+12. H. Wang and O. B. Akan, “Physics-Informed CSI Prediction for Reliable NTN-assisted IoT Services in Congested Orbits,” submitted to IEEE Internet of Things Journal, 2025.
+13. H. Cai, H. Wang, H. Dong, O. B. Akan, “Semantic Communication for the Internet of Space: New Architecture, Challenges, and Future Vision,” 2025.
 
 <br>
