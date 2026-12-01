@@ -40,16 +40,17 @@ Hanlin Cai (Lance) received the B.Sc. degree from the Engineering College, Natio
 
 <h3>Publications</h3>
 
-1. Z. Wang, Y. Li, H. Wang, H. Cai, Q. Chen, R. Li, and O. B. Akan, “Utility-Driven Clustered Federated Learning via Class-wise Interaction Attribution,” in Advances in Neural Information Processing Systems (NeurIPS), 2026.
-2. T. Xiao, G. Liu, Y. Li, H. Wang, H. Cai, R. Li, and O. B. Akan, “Personalized Safety in Federated Fine-Tuning of Large Language Models,” in Advances in Neural Information Processing Systems (NeurIPS), 2026.
-3. H. Dong, H. Wang, H. Cai, and O. B. Akan, “A reversed solar illumination dependence of unintended emission from Starlink Direct-to-Cell satellites at 72–234 MHz with the EDA2,” in Publications of the Astronomical Society of Australia (PASA), vol. 43, pp. e111, September 2026.
-4. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, “Payload Deadline Proxy Characterization for Isolated Transfers over LEO RF and Optical Access Links,” in IEEE Transactions on Aerospace and Electronic Systems, vol. 62, pp. 17856-17870, September 2026, doi: 10.1109/TAES.2026.3729948.
-5. H. Wang, H. Dong, H. Cai, and O. B. Akan, “Risk-Aware Link Adaptation Architecture for Ka-Band LEO Downlinks Under Ionospheric Disturbances,” in IEEE Transactions on Aerospace and Electronic Systems, vol. 62, pp. 13348-13360, 2026.
-6. H. Dong, H. Wang, H. Cai, and O. B. Akan, “Performance Bounds and Robust Filtering for LEO Inter-Satellite Synchronization under Cross-Epoch Doppler Coupling,” in Proc. IEEE International Workshop on Signal Processing Advances in Wireless Communications (IEEE SPAWC), Athens, Greece, September 2026.
-7. H. Cai, H. Wang, H. Dong, K. Li, and O. B. Akan, “Graph Representation-Based Model Poisoning on the Heterogeneous Internet of Agents,” in Proc. 22nd International Wireless Communications & Mobile Computing Conference (IWCMC), Shanghai, China, June 2026.
-8. H. Cai, O. B. Akan, “Semantic Learning for Molecular Communication in Internet of Bio-Nano Things,” Proceedings of the 9th Workshop on Molecular Communications, 2025.
-9. H. Cai and Z. Xu, et al., “Hybrid Detection Mechanism for Spoofing Attacks in Bluetooth Low Energy Networks,” Proceedings of the 22nd ACM International Conference on Mobile Systems, Applications, and Services, 2024.
-10. H. Cai, “Securing billion bluetooth devices Leveraging learning-based techniques,” Proceedings of the AAAI Conference on Artificial Intelligence, 2024.
+1. Q. Qin, J. Zheng, X. Wang, H. Cai, B. Liu, Y. Li, and O. B. Akan, “Releasable Is Not Transferable: Certified Release and Transport of Federated Agent Skills,” in Proc. 41st AAAI Conference on Artificial Intelligence (AAAI), 2027.
+2. Z. Wang, Y. Li, H. Wang, H. Cai, Q. Chen, R. Li, and O. B. Akan, “Utility-Driven Clustered Federated Learning via Class-wise Interaction Attribution,” in Advances in Neural Information Processing Systems (NeurIPS), 2026.
+3. T. Xiao, G. Liu, Y. Li, H. Wang, H. Cai, R. Li, and O. B. Akan, “Personalized Safety in Federated Fine-Tuning of Large Language Models,” in Advances in Neural Information Processing Systems (NeurIPS), 2026.
+4. H. Dong, H. Wang, H. Cai, and O. B. Akan, “A reversed solar illumination dependence of unintended emission from Starlink Direct-to-Cell satellites at 72–234 MHz with the EDA2,” in Publications of the Astronomical Society of Australia (PASA), vol. 43, pp. e111, September 2026.
+5. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, “Payload Deadline Proxy Characterization for Isolated Transfers over LEO RF and Optical Access Links,” in IEEE Transactions on Aerospace and Electronic Systems, vol. 62, pp. 17856-17870, September 2026, doi: 10.1109/TAES.2026.3729948.
+6. H. Wang, H. Dong, H. Cai, and O. B. Akan, “Risk-Aware Link Adaptation Architecture for Ka-Band LEO Downlinks Under Ionospheric Disturbances,” in IEEE Transactions on Aerospace and Electronic Systems, vol. 62, pp. 13348-13360, 2026.
+7. H. Dong, H. Wang, H. Cai, and O. B. Akan, “Performance Bounds and Robust Filtering for LEO Inter-Satellite Synchronization under Cross-Epoch Doppler Coupling,” in Proc. IEEE International Workshop on Signal Processing Advances in Wireless Communications (IEEE SPAWC), Athens, Greece, September 2026.
+8. H. Cai, H. Wang, H. Dong, K. Li, and O. B. Akan, “Graph Representation-Based Model Poisoning on the Heterogeneous Internet of Agents,” in Proc. 22nd International Wireless Communications & Mobile Computing Conference (IWCMC), Shanghai, China, June 2026.
+9. H. Cai, O. B. Akan, “Semantic Learning for Molecular Communication in Internet of Bio-Nano Things,” Proceedings of the 9th Workshop on Molecular Communications, 2025.
+10. H. Cai and Z. Xu, et al., “Hybrid Detection Mechanism for Spoofing Attacks in Bluetooth Low Energy Networks,” Proceedings of the 22nd ACM International Conference on Mobile Systems, Applications, and Services, 2024.
+11. H. Cai, “Securing billion bluetooth devices Leveraging learning-based techniques,” Proceedings of the AAAI Conference on Artificial Intelligence, 2024.
 
 <br>
 

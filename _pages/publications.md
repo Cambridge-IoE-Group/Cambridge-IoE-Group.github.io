@@ -290,6 +290,7 @@ nav_order: 2
 ## <span class="section-title" id="conference-papers">Conference Papers</span>
 
 <ol class="pubs" reversed>
+  <li>Q. Qin, J. Zheng, X. Wang, H. Cai, B. Liu, Y. Li, and O. B. Akan, "Releasable Is Not Transferable: Certified Release and Transport of Federated Agent Skills," in Proc. <strong>41st AAAI Conference on Artificial Intelligence (AAAI)</strong>, 2027.</li>
   <li>A. S. Okcu and O. B. Akan, "Budgeted Temporal Context Selection for Time Series Forecasting," in <strong>NeurIPS TS-LIMITS Workshop: Generalization for Time Series in Tight Settings: Latency, Inference, Memory, prIvacy and susTainability</strong>, 2026.</li>
   <li>E. Haciyanli, A. S. Okcu, M. Sahin, and O. B. Akan, "Influence of History in Federated Unlearning," in <strong>NeurIPS InfPriv Workshop: Beyond Private Training: The New Landscape of AI Privacy</strong>, 2026.</li>
   <li>Z. Wang, Y. Li, H. Wang, H. Cai, Q. Chen, R. Li, and O. B. Akan, "Utility-Driven Clustered Federated Learning via Class-wise Interaction Attribution," in <strong>Advances in Neural Information Processing Systems (NeurIPS)</strong>, 2026.</li>
