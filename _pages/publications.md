@@ -38,6 +38,7 @@ nav_order: 2
 ## <span class="section-title" id="journal-papers">Journal Papers</span>
 
 <ol class="pubs" reversed>
+  <li>H. Ni and O. B. Akan, "A Control-Referenced Tri-Channel OECT Receiver for Hybrid Molecular Communication Toward Brain Organoid Interfaces," to appear in <strong>IEEE Transactions on Molecular, Biological, and Multi-Scale Communications</strong>, 2026.</li>
   <li>M. Sahin and O. B. Akan, "Low-Complexity Run-Length-Limited ISI-Mitigation (RLIM) Codes for Molecular Communication," to appear in <strong>IEEE Transactions on Molecular, Biological, and Multi-Scale Communications</strong>, November 2026.</li>
   <li>F. Merdan and O. B. Akan, "Airborne Particle Communication Through Time-varying Diffusion-Advection Channels," in <strong>IEEE Transactions on Communications</strong> (Early Access), doi: 10.1109/TCOMM.2026.3752715, 2026.</li>
   <li>S. Ozcan and O. B. Akan, "A Molecular Communication Channel Model for Early Epileptic Seizure Detection via Synaptic Glutamate Dynamics," in <strong>IEEE Transactions on NanoBioscience</strong> (Early Access), doi: 10.1109/TNB.2026.3746027, 2026.</li>
@@ -448,7 +449,6 @@ nav_order: 2
   <li>S. Zhang and O. B. Akan, "Dispersion-Domain Detection for Mobile Molecular Communication Under Multiplicative Geometry Uncertainty," submitted to <strong>IEEE Transactions on Molecular, Biological, and Multi-Scale Communications</strong>, 2026.</li>
   <li>H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, "Rain Rate Estimation Bounds and Weather-Adaptive Pilot Allocation for LEO Satellite ISAC," submitted to <strong>IEEE Transactions on Wireless Communications</strong>, April 2026.</li>
   <li>H. Dong and O. B. Akan, "CisLunarSense: Opportunistic ISAC for Debris Detection at the Lunar Gateway," submitted to <strong>IEEE Transactions on Aerospace and Electronic Systems</strong>, April 2026.</li>
-  <li>H. Ni and O. B. Akan, "A Control-Referenced Tri-Channel OECT Receiver for Hybrid Molecular Communication Toward Brain Organoid Interfaces," submitted to <strong>IEEE Transactions on Molecular, Biological, and Multi-Scale Communications</strong>, April 2026.</li>
   <li>D. Luan, C. Liang, J. Huang, Z. Lin, K. Meng, C.-X. Wang, J. Thompson, and O. B. Akan, "Hybrid Mamba-Attention Neural Architecture for Channel Estimation," submitted to <strong>IEEE Global Communications Conference (GLOBECOM)</strong>, April 2026.</li>
   <li>Z. Zhang, H. Feng, P. Song, and O. B. Akan, "Channel Cognitive Twins: Fusing Physics-Informed Digital Twins for Proactive THz Links in 6G Non-Terrestrial Networks," submitted to <strong>IEEE Transactions on Network Science and Engineering</strong>, March 2026.</li>
   <li>H. Wang and O. B. Akan, "Edge-Side Fingerprints of Service Tiering and Quota Throttling in Starlink," submitted to <strong>IEEE Networking Letters</strong>, February 2026.</li>
