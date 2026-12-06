@@ -37,7 +37,7 @@ Melih Sahin is a Ph.D. student in Engineering at the University of Cambridge. He
 
 <h3>Publications</h3>
 
-1. M. Sahin and O. B. Akan, “Low-Complexity Run-Length-Limited ISI-Mitigation (RLIM) Codes for Molecular Communication,” to appear in IEEE Transactions on Molecular, Biological, and Multi-Scale Communications, November 2026.
+1. M. Sahin and O. B. Akan, “Low-Complexity Run-Length-Limited ISI-Mitigation (RLIM) Codes for Molecular Communication,” IEEE Transactions on Molecular, Biological, and Multi-Scale Communications (Early Access), doi: 10.1109/TMBMC.2026.3760677, 2026.
 2. M. Sahin and O. B. Akan, “Masked Neural Detection for Run-Length-Limited Channel Coding in Molecular Communication,” IEEE Communications Letters, vol. 30, pp. 3204-3208, September 2026.
 3. M. Sahin and O. B. Akan, “Run-Length-Limited ISI-Mitigation (RLIM) Coding for Molecular Communication,” IEEE Transactions on Molecular, Biological, and Multi-Scale Communications, vol. 12, pp. 376-387, 2026.
 4. E. Haciyanli, A. S. Okcu, M. Sahin, and O. B. Akan, “Influence of History in Federated Unlearning,” in NeurIPS InfPriv Workshop: Beyond Private Training: The New Landscape of AI Privacy, 2026.

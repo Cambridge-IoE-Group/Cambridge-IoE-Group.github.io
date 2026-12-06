@@ -39,7 +39,7 @@ Hongbin Ni received his BEng degree in Mechatronic Engineering from the Universi
 
 <h3>Publications</h3>
 
-1. H. Ni and O. B. Akan, “A Control-Referenced Tri-Channel OECT Receiver for Hybrid Molecular Communication Toward Brain Organoid Interfaces,” to appear in IEEE Transactions on Molecular, Biological, and Multi-Scale Communications, 2026.
+1. H. Ni and O. B. Akan, “A Control-Referenced Tri-Channel OECT Receiver for Hybrid Molecular Communication Toward Brain Organoid Interfaces,” to appear in IEEE Transactions on Molecular, Biological, and Multi-Scale Communications, December 2026.
 2. H. Ni and O. B. Akan, “ART-Rx: A Proportional-Integral-Derivative (PID) Controlled Adaptive Real-Time Threshold Receiver for Molecular Communication,” IEEE Transactions on Molecular, Biological, and Multi-Scale Communications (Early Access), doi: 10.1109/TMBMC.2025.3581470, 2025.
 
 <br>

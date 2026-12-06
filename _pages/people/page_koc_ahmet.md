@@ -38,7 +38,7 @@ Ahmet Burak Kılıç received his B.Sc. degree in Electrical and Electronics Eng
 
 <h3>Publications</h3>
 
-1. A. B. Kilic and O. B. Akan, “Acoustic, VOC, and Multimodal Stress Source Localization in the Internet of Plants,” to appear in IEEE Transactions on Molecular, Biological, and Multi-Scale Communications, 2026.
+1. A. B. Kilic and O. B. Akan, “Acoustic, VOC, and Multimodal Stress Source Localization in the Internet of Plants,” to appear in IEEE Transactions on Molecular, Biological, and Multi-Scale Communications, December 2026.
 2. A. B. Kilic, F. E. Bilgen, and O. B. Akan, “Channel Modeling and Experimental Validation of Odor-Based Molecular Communication Systems,” IEEE Transactions on Molecular, Biological, and Multi-Scale Communications, vol. 12, pp. 1125–1129, September 2026.
 3. A. B. Kilic, F. E. Bilgen, and O. B. Akan, “Channel Modeling and Experimental Validation of Odor-Based Molecular Communication Systems,” in 10th International Workshop on Molecular Communications, Istanbul, Türkiye, Apr. 2026.
 4. A. B. Kilic and O. B. Akan, "Information and Communication Theoretical Foundations of the Internet of Plants, Principles, Challenges, and Future Directions,", arXiv, 2025.
