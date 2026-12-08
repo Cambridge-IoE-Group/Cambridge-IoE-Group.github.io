@@ -46,7 +46,7 @@ Ayse Sila Okcu received her B.Sc. degree in Electrical and Electronics Engineeri
 
 <h3>Conference Papers</h3>
 
-1. A. S. Okcu and O. B. Akan, “Robust Network Optimization Under Wasserstein Ambiguity,” in Proc. IEEE INFOCOM 2027, 2027.
+1. A. S. Okcu and O. B. Akan, “Robust Network Optimization Under Wasserstein Ambiguity,” in Proc. IEEE INFOCOM 2027, Hawaii, USA, 2027.
 2. A. S. Okcu and O. B. Akan, “Budgeted Temporal Context Selection for Time Series Forecasting,” in NeurIPS TS-LIMITS Workshop: Generalization for Time Series in Tight Settings: Latency, Inference, Memory, prIvacy and susTainability, 2026.
 3. E. Haciyanli, A. S. Okcu, M. Sahin, and O. B. Akan, “Influence of History in Federated Unlearning,” in NeurIPS InfPriv Workshop: Beyond Private Training: The New Landscape of AI Privacy, 2026.
 4. A. S. Okcu, O. T. Baydas, and O. B. Akan, “Certified Characterization of Privacy, Participation, and Convergence in Over-the-Air Federated Learning,” in ICML AI4NextG Workshop: AI and ML for Next-Generation Wireless Communications and Networking, Seoul, South Korea, July 2026.

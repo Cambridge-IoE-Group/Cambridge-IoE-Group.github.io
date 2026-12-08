@@ -39,7 +39,7 @@ Shaojie Zhang received his B.Sc. degree in Electrical and Electronics Engineerin
 
 <h3>Publications</h3>
 
-1. S. Zhang, H. Wang, and O. B. Akan, “Joint Source Activity and CSK Sequence Detection through Passive Transport Signatures,” in Proc. IEEE INFOCOM 2027, 2027.
+1. S. Zhang, H. Wang, and O. B. Akan, “Joint Source Activity and CSK Sequence Detection through Passive Transport Signatures,” in Proc. IEEE INFOCOM 2027, Hawaii, USA, 2027.
 2. S. Zhang and O. B. Akan, “Chemo-Hydrodynamic Transceivers for the Internet of Bio-Nano Things: Modeling the Joint Propulsion-Transmission Trade-off,” in IEEE Internet of Things Journal, vol. 13, no. 14, pp. 32101-32114, July 2026, doi: 10.1109/JIOT.2026.3689994.
 3. S. Zhang and O. B. Akan, “Ion Transmitter for Molecular Communication,” in IEEE Transactions on NanoBioscience, vol. 25, no. 3, pp. 361-370, July 2026.
 4. S. Zhang, O. B. Akan, “3D Receiver for Molecular Communications in Internet of Organoids,” IEEE Transactions on Molecular, Biological and Multi-Scale Communications, vol. 11, no. 1, pp. 91–100, March 2025.

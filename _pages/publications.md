@@ -292,8 +292,8 @@ nav_order: 2
 ## <span class="section-title" id="conference-papers">Conference Papers</span>
 
 <ol class="pubs" reversed>
-  <li>S. Zhang, H. Wang, and O. B. Akan, "Joint Source Activity and CSK Sequence Detection through Passive Transport Signatures," in Proc. <strong>IEEE INFOCOM 2027</strong>, 2027.</li>
-  <li>A. S. Okcu and O. B. Akan, "Robust Network Optimization Under Wasserstein Ambiguity," in Proc. <strong>IEEE INFOCOM 2027</strong>, 2027.</li>
+  <li>S. Zhang, H. Wang, and O. B. Akan, "Joint Source Activity and CSK Sequence Detection through Passive Transport Signatures," in Proc. <strong>IEEE INFOCOM 2027</strong>, Hawaii, USA, 2027.</li>
+  <li>A. S. Okcu and O. B. Akan, "Robust Network Optimization Under Wasserstein Ambiguity," in Proc. <strong>IEEE INFOCOM 2027</strong>, Hawaii, USA, 2027.</li>
   <li>Q. Qin, J. Zheng, X. Wang, H. Cai, B. Liu, Y. Li, and O. B. Akan, "Releasable Is Not Transferable: Certified Release and Transport of Federated Agent Skills," in Proc. <strong>41st AAAI Conference on Artificial Intelligence (AAAI)</strong>, 2027.</li>
   <li>A. S. Okcu and O. B. Akan, "Budgeted Temporal Context Selection for Time Series Forecasting," in <strong>NeurIPS TS-LIMITS Workshop: Generalization for Time Series in Tight Settings: Latency, Inference, Memory, prIvacy and susTainability</strong>, 2026.</li>
   <li>E. Haciyanli, A. S. Okcu, M. Sahin, and O. B. Akan, "Influence of History in Federated Unlearning," in <strong>NeurIPS InfPriv Workshop: Beyond Private Training: The New Landscape of AI Privacy</strong>, 2026.</li>
