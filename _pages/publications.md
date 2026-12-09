@@ -418,6 +418,8 @@ nav_order: 2
 
 <!-- Ordering: reverse-chronological by submission date (newest submissions at the top), mirroring the CXC publications page. -->
 <ol class="pubs" reversed>
+  <li>D. Luan, C. Liang, J. Huang, Z. Lin, K. Meng, C.-X. Wang, J. Thompson, and O. B. Akan, "Hybrid Mamba-Attention Neural Architecture for Channel Estimation," submitted to <strong>IEEE Wireless Communications Letters</strong>, December 2026.</li>
+  <li>K. Li, Z. Zhang, A. Pourkabirian, W. Ni, F. Dressler, and O. B. Akan, "Resilient Federated Learning for Distributed Agentic AI: A Survey and Research Agenda," submitted to <strong>Computer Networks</strong>, December 2026.</li>
   <li>H. Wang, G. Liu, and O. B. Akan, "Passive Multistatic Sensing With Scheduled LEO Satellite Downlinks: Reference Interference and Illumination Diversity," submitted to <strong>IEEE Transactions on Aerospace and Electronic Systems</strong>, December 2026.</li>
   <li>L. Cao, Y. Yang, Z. Gong, H. Wang, L. Zhang, and O. B. Akan, "Adaptive Latency-Power Prioritization with RIS-Aided Multi-Hop Multi-Path Sidelink in 6G V2X," submitted to <strong>IEEE Transactions on Green Communications and Networking</strong>, November 2026.</li>
   <li>Z. Zhang and O. B. Akan, "Dual-Functional FMCW Waveform and Hybrid Beam Design for Terahertz Space Debris Sensing and Inter-Satellite Communications," submitted to <strong>IEEE Transactions on Communications</strong>, November 2026.</li>
@@ -437,7 +439,6 @@ nav_order: 2
   <li>J. Zhan, H. Cai, T. He, and O. B. Akan, "ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inference over Solar-Powered LEO Satellite Networks," submitted to <strong>IEEE Transactions on Mobile Computing</strong>, September 2026.</li>
   <li>Z. Zhang and O. B. Akan, "A Robust THz Interface Docking Framework Based on Near-Field ISAC Sensing and Robotic Control," submitted to <strong>IEEE Transactions on Mobile Computing</strong>, September 2026.</li>
   <li>S. Zhang and O. B. Akan, "Inter-Organ Molecular Communication: A Survey of Message Identification and Task-Oriented Signal Reproduction," submitted to <strong>IEEE Communications Surveys and Tutorials</strong>, September 2026.</li>
-  <li>K. Li, Z. Zhang, A. Pourkabirian, W. Ni, F. Dressler, and O. B. Akan, "Towards Resilient Federated Learning in CyberEdge Networks: Recent Advances and Future Trends," submitted to <strong>Artificial Intelligence Review</strong>, September 2026.</li>
   <li>H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, "Active–Passive Spectrum Coexistence via Power Textures for Astronomical-Signal Identifiability," submitted to <strong>IEEE Transactions on Wireless Communications</strong>, August 2026.</li>
   <li>H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, "Fence-and-Flash: Sequential ISAC for Probabilistic LEO Debris Characterization over Inter-Satellite Links," submitted to <strong>IEEE Transactions on Wireless Communications</strong>, August 2026.</li>
   <li>H. Ni, H. Dong, and O. B. Akan, "Reliability Limits and Decoding for Partial Nanopore Protein Rereads With Persistent State," submitted to <strong>IEEE Transactions on Communications</strong>, August 2026.</li>
@@ -451,7 +452,6 @@ nav_order: 2
   <li>S. Zhang and O. B. Akan, "Dispersion-Domain Detection for Mobile Molecular Communication Under Multiplicative Geometry Uncertainty," submitted to <strong>IEEE Transactions on Molecular, Biological, and Multi-Scale Communications</strong>, 2026.</li>
   <li>H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, "Rain Rate Estimation Bounds and Weather-Adaptive Pilot Allocation for LEO Satellite ISAC," submitted to <strong>IEEE Transactions on Wireless Communications</strong>, April 2026.</li>
   <li>H. Dong and O. B. Akan, "CisLunarSense: Opportunistic ISAC for Debris Detection at the Lunar Gateway," submitted to <strong>IEEE Transactions on Aerospace and Electronic Systems</strong>, April 2026.</li>
-  <li>D. Luan, C. Liang, J. Huang, Z. Lin, K. Meng, C.-X. Wang, J. Thompson, and O. B. Akan, "Hybrid Mamba-Attention Neural Architecture for Channel Estimation," submitted to <strong>IEEE Global Communications Conference (GLOBECOM)</strong>, April 2026.</li>
   <li>Z. Zhang, H. Feng, P. Song, and O. B. Akan, "Channel Cognitive Twins: Fusing Physics-Informed Digital Twins for Proactive THz Links in 6G Non-Terrestrial Networks," submitted to <strong>IEEE Transactions on Network Science and Engineering</strong>, March 2026.</li>
   <li>H. Wang and O. B. Akan, "Edge-Side Fingerprints of Service Tiering and Quota Throttling in Starlink," submitted to <strong>IEEE Networking Letters</strong>, February 2026.</li>
   <li>F. Merdan and O. B. Akan, "Odor Communication with Green Leaf Volatiles for Stress Signalling in the Internet of Plants," submitted to <strong>IEEE Transactions on Molecular, Biological, and Multi-Scale Communications</strong>, February 2026.</li>

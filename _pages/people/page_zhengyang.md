@@ -46,9 +46,9 @@ Mr. Zhengyang Zhang joined the Centre for neXt Communications (CXC) as a PhD stu
 
 <h3>Submitted Papers</h3>
 
-1. Z. Zhang and O. B. Akan, “Dual-Functional FMCW Waveform and Hybrid Beam Design for Terahertz Space Debris Sensing and Inter-Satellite Communications,” submitted to IEEE Transactions on Communications, November 2026.
-2. Z. Zhang and O. B. Akan, “A Robust THz Interface Docking Framework Based on Near-Field ISAC Sensing and Robotic Control,” submitted to IEEE Transactions on Mobile Computing, September 2026.
-3. K. Li, Z. Zhang, A. Pourkabirian, W. Ni, F. Dressler, O. B. Akan, “Towards Resilient Federated Learning in CyberEdge Networks: Recent Advances and Future Trends,” submitted to Artificial Intelligence Review, September 2026.
+1. K. Li, Z. Zhang, A. Pourkabirian, W. Ni, F. Dressler, and O. B. Akan, “Resilient Federated Learning for Distributed Agentic AI: A Survey and Research Agenda,” submitted to Computer Networks, December 2026.
+2. Z. Zhang and O. B. Akan, “Dual-Functional FMCW Waveform and Hybrid Beam Design for Terahertz Space Debris Sensing and Inter-Satellite Communications,” submitted to IEEE Transactions on Communications, November 2026.
+3. Z. Zhang and O. B. Akan, “A Robust THz Interface Docking Framework Based on Near-Field ISAC Sensing and Robotic Control,” submitted to IEEE Transactions on Mobile Computing, September 2026.
 4. Z. Zhang, H. Feng, P. Song, and O. B. Akan, “Channel Cognitive Twins: Fusing Physics-Informed Digital Twins for Proactive THz Links in 6G Non-Terrestrial Networks,” submitted to IEEE Transactions on Network Science and Engineering, March 2026.
 
 
