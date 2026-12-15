@@ -47,7 +47,7 @@ Sude Özcan completed her high school education in Istanbul Capa Science High Sc
 
 <h3>Conference Papers</h3>
 
-1. M. Metin, S. Özcan, A. B. Yıldırım, S. Baghaee, E. Uysal, and A. H. E. Osunluk, “Duty Cycle Compatible Fresh Data Tranmission with LoRa,” in 33rd IEEE Conference on Signal Processing and Communications Applications (SIU 2025), İstanbul, Türkiye, 2025, doi: 10.1109/SIU66497.2025.11112205.
+1. M. Metin, S. Özcan, A. B. Yıldırım, S. Baghaee, E. Uysal, and A. H. E. Osunluk, “Duty Cycle Compatible Fresh Data Tranmission with LoRa,” in 33rd IEEE Conference on Signal Processing and Communications Applications (SIU 2025), İstanbul, Türkiye, 2025.
 
 2. M. Metin, S. Özcan, A. B. Yıldırım, S. Baghaee, & E. Uysal, “LoRaFRESH: AoI Optimization in Duty Cycle-Constrained LoRa-Based IoT Networks,” in 2025 12th Advanced Satellite Multimedia Systems Conference and the 18th Signal Processing for Space Communications Workshop (ASMS SPSC), 2025. (conference presentation)
 

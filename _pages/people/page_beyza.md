@@ -46,7 +46,7 @@ Dr. Beyza Ezgi Örtlek completed her high school education at Ankara Fen Lisesi 
 3. M. Sahin, B. E. Ortlek and O. B. Akan, "Molecular Arithmetic Coding (MoAC) and Optimized Molecular Prefix Coding (MoPC) for Diffusion-Based Molecular Communication," IEEE Transactions on Molecular, Biological and Multi-Scale Communications, vol. 11, no. 1, pp. 66-77, March 2025.
 4. D. Aktas, B. E. Ortlek, M. Civas, E. Baradari, A. S. Okcu, M. Whitfield, O. Cetinkaya, O. B. Akan, "Odor-Based Molecular Communications: State-of-the-Art, Vision, Challenges, and Frontier Directions," IEEE Communications Surveys and Tutorials, vol. 27, no. 4, pp. 2658-2692, Aug. 2025.
 5. M. Civas, M. Kuscu, O. Cetinkaya, B. E. Ortlek, O. B. Akan, "Graphene and Related Materials for the Internet of Bio-Nano Things," APL Materials, vol. 11, no. 8, pp. 080901, August 2023.
-6. B. E. Ortlek, O. B. Akan, "Communication Theoretical Analysis of P-Cresol Signaling in Gut-Brain Axis with Autism Spectrum Disorder," in IEEE ICC ’23, Rome, Italy, May 2023, doi: 10.1109/ICC45041.2023.10279237.
+6. B. E. Ortlek, O. B. Akan, "Communication Theoretical Analysis of P-Cresol Signaling in Gut-Brain Axis with Autism Spectrum Disorder," in IEEE ICC ’23, Rome, Italy, May 2023.
 
 <br>
 

@@ -47,7 +47,7 @@ Fatih Efe Bilgen is a Ph.D. candidate in Engineering at the University of Cambri
 <h3>Conference Papers</h3>
 
 1. F. E. Bilgen, A. S. Okcu, O. T. Baydas, and O. B. Akan, “Internet of Intelligent Reflecting Surfaces (IoIRS),” in Proc. IEEE International Symposium on Personal, Indoor, and Mobile Radio Communications (PIMRC), Singapore, Sep. 2026.
-2. F. E. Bilgen and O. B. Akan, “Mycorrhizal Fungi and Plant Symbiosis for Energy Harvesting in the Internet of Plants,” in Proc. ACM NanoCom 2024, Milan, Italy, Oct. 2024. doi: 10.1145/3686015.3689365.
+2. F. E. Bilgen and O. B. Akan, “Mycorrhizal Fungi and Plant Symbiosis for Energy Harvesting in the Internet of Plants,” in Proc. ACM NanoCom 2024, Milan, Italy, Oct. 2024.
 
 <br>
 
