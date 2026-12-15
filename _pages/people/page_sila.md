@@ -40,7 +40,7 @@ Ayse Sila Okcu received her B.Sc. degree in Electrical and Electronics Engineeri
 <h3>Publications</h3>
 
 1. A. S. Okcu, M. E. Bas, and O. B. Akan, “Physical Limits of Proximal Tumor Detection via MAGE-A Extracellular Vesicles,” IEEE Transactions on Molecular, Biological, and Multi-Scale Communications (Early Access), doi: 10.1109/TMBMC.2026.3719283, 2026.
-2. D. Aktas, B. E. Ortlek, M. Civas, E. Baradari, A. B. Kilic, F. E. Bilgen, A. S. Okcu, M. Whitfield, O. Cetinkaya, and O. B. Akan, “Odor-Based Molecular Communications: State-of-the-Art, Vision, Challenges, and Frontier Directions,” IEEE Communications Surveys & Tutorials, doi: 10.1109/COMST.2024.3487472, 2024.
+2. D. Aktas, B. E. Ortlek, M. Civas, E. Baradari, A. B. Kilic, F. E. Bilgen, A. S. Okcu, M. Whitfield, O. Cetinkaya, and O. B. Akan, “Odor-Based Molecular Communications: State-of-the-Art, Vision, Challenges, and Frontier Directions,” IEEE Communications Surveys & Tutorials, vol. 27, no. 4, pp. 2658-2692, August 2025.
 
 <br>
 
