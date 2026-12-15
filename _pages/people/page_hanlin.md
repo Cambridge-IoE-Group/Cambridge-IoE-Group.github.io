@@ -56,13 +56,14 @@ Hanlin Cai (Lance) received the B.Sc. degree from the Engineering College, Natio
 
 <h3>Submitted Papers</h3>
 
-1. K. Li, H. Cai, Z. Liu, Y. Li, J. Alcaraz Calero, W. Ni, F. Dressler, and O. B. Akan, "Byzantine-Resilient Federated Large Language Model via Hypergraph Message Passing," submitted to IEEE Transactions on Information Forensics and Security, October 2026.
-2. J. Zhan, H. Cai, T. He, and O. B. Akan, "ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inference over Solar-Powered LEO Satellite Networks," submitted to IEEE Transactions on Mobile Computing, September 2026.
-3. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, "Active–Passive Spectrum Coexistence via Power Textures for Astronomical-Signal Identifiability," submitted to IEEE Transactions on Wireless Communications, August 2026.
-4. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, "Fence-and-Flash: Sequential ISAC for Probabilistic LEO Debris Characterization over Inter-Satellite Links," submitted to IEEE Transactions on Wireless Communications, August 2026.
-5. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, "Deadline-Bound Finite-Object Delivery over Intermittent LEO Satellite Contact Plans under Residual-Service Accounting," submitted to IEEE Transactions on Mobile Computing, June 2026.
-6. H. Cai, K. Li, H. Wang, H. Dong, Y. Li, F. Dressler, and O. B. Akan, "Graph Representation Learning Augmented Model Manipulation on Federated Fine-Tuning of LLMs," submitted to IEEE Transactions on Network Science and Engineering, May 2026.
-7. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, "Rain Rate Estimation Bounds and Weather-Adaptive Pilot Allocation for LEO Satellite ISAC," submitted to IEEE Transactions on Wireless Communications, April 2026.
-8. H. Cai, H. Wang, H. Dong, O. B. Akan, "Semantic Communication for the Internet of Space: New Architecture, Challenges, and Future Vision", 2025.
+1. H. Dong, U. Kahveci, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, "RainScout: Rain-Aware Satellite Selection for LEO Networks," submitted to IEEE Transactions on Wireless Communications, December 2026.
+2. K. Li, H. Cai, Z. Liu, Y. Li, J. Alcaraz Calero, W. Ni, F. Dressler, and O. B. Akan, "Byzantine-Resilient Federated Large Language Model via Hypergraph Message Passing," submitted to IEEE Transactions on Information Forensics and Security, October 2026.
+3. J. Zhan, H. Cai, T. He, and O. B. Akan, "ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inference over Solar-Powered LEO Satellite Networks," submitted to IEEE Transactions on Mobile Computing, September 2026.
+4. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, "Active–Passive Spectrum Coexistence via Power Textures for Astronomical-Signal Identifiability," submitted to IEEE Transactions on Wireless Communications, August 2026.
+5. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, "Fence-and-Flash: Sequential ISAC for Probabilistic LEO Debris Characterization over Inter-Satellite Links," submitted to IEEE Transactions on Wireless Communications, August 2026.
+6. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, "Deadline-Bound Finite-Object Delivery over Intermittent LEO Satellite Contact Plans under Residual-Service Accounting," submitted to IEEE Transactions on Mobile Computing, June 2026.
+7. H. Cai, K. Li, H. Wang, H. Dong, Y. Li, F. Dressler, and O. B. Akan, "Graph Representation Learning Augmented Model Manipulation on Federated Fine-Tuning of LLMs," submitted to IEEE Transactions on Network Science and Engineering, May 2026.
+8. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, "Rain Rate Estimation Bounds and Weather-Adaptive Pilot Allocation for LEO Satellite ISAC," submitted to IEEE Transactions on Wireless Communications, April 2026.
+9. H. Cai, H. Wang, H. Dong, O. B. Akan, "Semantic Communication for the Internet of Space: New Architecture, Challenges, and Future Vision", 2025.
 
 <br>

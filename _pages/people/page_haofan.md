@@ -61,20 +61,21 @@ Haofan Dong joined the Centre for neXt Communications (CXC) at the University of
 
 <h3>Submitted Papers</h3>
 
-1. O. T. Baydas, H. Wang, H. Dong, and O. B. Akan, “Scintillation Channel Neural Operator for Ionospheric Disturbances on Space-Earth Communication Links,” submitted to IEEE Transactions on Communications, October 2026.
-2. D. Luan, J. S. Thompson, K. Meng, Z. Lin, H. Dong, T. O'Farrell, and O. B. Akan, “Channel Estimation Aware Port Selection Strategy for Fluid Antenna Systems,” submitted to IEEE Transactions on Wireless Communications, September 2026.
-3. H. Dong and O. B. Akan, “EACR: Estimator-Aware Coexistence Regions for Service-Equivalent ISAC Waveforms,” submitted to IEEE Wireless Communications Letters, September 2026.
-4. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, “Active–Passive Spectrum Coexistence via Power Textures for Astronomical-Signal Identifiability,” submitted to IEEE Transactions on Wireless Communications, August 2026.
-5. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, “Fence-and-Flash: Sequential ISAC for Probabilistic LEO Debris Characterization over Inter-Satellite Links,” submitted to IEEE Transactions on Wireless Communications, August 2026.
-6. H. Ni, H. Dong, and O. B. Akan, “Reliability Limits and Decoding for Partial Nanopore Protein Rereads With Persistent State,” submitted to IEEE Transactions on Communications, August 2026.
-7. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, “Deadline-Bound Finite-Object Delivery over Intermittent LEO Satellite Contact Plans under Residual-Service Accounting,” submitted to IEEE Transactions on Mobile Computing, June 2026.
-8. H. Cai, K. Li, H. Wang, H. Dong, Y. Li, F. Dressler, and O. B. Akan, “Graph Representation Learning Augmented Model Manipulation on Federated Fine-Tuning of LLMs,” submitted to IEEE Transactions on Network Science and Engineering, 2026.
-9. H. Dong and O. B. Akan, “MI-ISAC: Magneto-Inductive Integrated Sensing and Communication in the Reactive Near-Field for RF-Denied Environments,” submitted to IEEE Communications Magazine, 2026.
-10. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, “Rain Rate Estimation Bounds and Weather-Adaptive Pilot Allocation for LEO Satellite ISAC,” submitted to IEEE Transactions on Wireless Communications, April 2026.
-11. H. Dong and O. B. Akan, “CisLunarSense: Opportunistic ISAC for Debris Detection at the Lunar Gateway,” submitted to IEEE Transactions on Aerospace and Electronic Systems, April 2026.
-12. H. Dong and O. B. Akan, “Cramér–Rao Bounds for Magneto-Inductive Integrated Sensing and Communications,” submitted to IEEE Wireless Communications Letters, February 2026.
-13. H. Dong and O. B. Akan, “Fundamental Limits of THz Inter-Satellite ISAC Under Hardware Impairments,” submitted to IEEE Transactions on Wireless Communications, 2025.
-14. H. Cai, H. Wang, H. Dong, O. B. Akan, “Semantic Communication for the Internet of Space: New Architecture, Challenges, and Future Vision,” 2025.
+1. H. Dong, U. Kahveci, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, “RainScout: Rain-Aware Satellite Selection for LEO Networks,” submitted to IEEE Transactions on Wireless Communications, December 2026.
+2. O. T. Baydas, H. Wang, H. Dong, and O. B. Akan, “Scintillation Channel Neural Operator for Ionospheric Disturbances on Space-Earth Communication Links,” submitted to IEEE Transactions on Communications, October 2026.
+3. D. Luan, J. S. Thompson, K. Meng, Z. Lin, H. Dong, T. O'Farrell, and O. B. Akan, “Channel Estimation Aware Port Selection Strategy for Fluid Antenna Systems,” submitted to IEEE Transactions on Wireless Communications, September 2026.
+4. H. Dong and O. B. Akan, “EACR: Estimator-Aware Coexistence Regions for Service-Equivalent ISAC Waveforms,” submitted to IEEE Wireless Communications Letters, September 2026.
+5. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, “Active–Passive Spectrum Coexistence via Power Textures for Astronomical-Signal Identifiability,” submitted to IEEE Transactions on Wireless Communications, August 2026.
+6. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, “Fence-and-Flash: Sequential ISAC for Probabilistic LEO Debris Characterization over Inter-Satellite Links,” submitted to IEEE Transactions on Wireless Communications, August 2026.
+7. H. Ni, H. Dong, and O. B. Akan, “Reliability Limits and Decoding for Partial Nanopore Protein Rereads With Persistent State,” submitted to IEEE Transactions on Communications, August 2026.
+8. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, “Deadline-Bound Finite-Object Delivery over Intermittent LEO Satellite Contact Plans under Residual-Service Accounting,” submitted to IEEE Transactions on Mobile Computing, June 2026.
+9. H. Cai, K. Li, H. Wang, H. Dong, Y. Li, F. Dressler, and O. B. Akan, “Graph Representation Learning Augmented Model Manipulation on Federated Fine-Tuning of LLMs,” submitted to IEEE Transactions on Network Science and Engineering, 2026.
+10. H. Dong and O. B. Akan, “MI-ISAC: Magneto-Inductive Integrated Sensing and Communication in the Reactive Near-Field for RF-Denied Environments,” submitted to IEEE Communications Magazine, 2026.
+11. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, “Rain Rate Estimation Bounds and Weather-Adaptive Pilot Allocation for LEO Satellite ISAC,” submitted to IEEE Transactions on Wireless Communications, April 2026.
+12. H. Dong and O. B. Akan, “CisLunarSense: Opportunistic ISAC for Debris Detection at the Lunar Gateway,” submitted to IEEE Transactions on Aerospace and Electronic Systems, April 2026.
+13. H. Dong and O. B. Akan, “Cramér–Rao Bounds for Magneto-Inductive Integrated Sensing and Communications,” submitted to IEEE Wireless Communications Letters, February 2026.
+14. H. Dong and O. B. Akan, “Fundamental Limits of THz Inter-Satellite ISAC Under Hardware Impairments,” submitted to IEEE Transactions on Wireless Communications, 2025.
+15. H. Cai, H. Wang, H. Dong, O. B. Akan, “Semantic Communication for the Internet of Space: New Architecture, Challenges, and Future Vision,” 2025.
 
 
 <br>

@@ -55,13 +55,14 @@ O. Tansel Baydas joined Cambridge as a Ph.D. student in 2024. He received his B.
 
 <h3>Submitted Papers</h3>
 
-1. Z. Gong, Z. Liu, H. Wang, O. T. Baydas, L. Cao, X. Xu, and O. B. Akan, “StarMind: Challenges and Opportunities in Orbital Computing,” submitted to IEEE Communications Magazine, October 2026.
-2. O. T. Baydas, H. Wang, H. Dong, and O. B. Akan, “Scintillation Channel Neural Operator for Ionospheric Disturbances on Space-Earth Communication Links,” submitted to IEEE Transactions on Communications, October 2026.
-3. O. T. Baydas and O. B. Akan, “Resolution Blind Spots of Fourier Layers: Covert Poisoning and Information-Theoretic Limits of Validation,” submitted to IEEE Journal on Selected Areas in Information Theory, October 2026.
-4. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, “Active–Passive Spectrum Coexistence via Power Textures for Astronomical-Signal Identifiability,” submitted to IEEE Transactions on Wireless Communications, August 2026.
-5. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, “Fence-and-Flash: Sequential ISAC for Probabilistic LEO Debris Characterization over Inter-Satellite Links,” submitted to IEEE Transactions on Wireless Communications, August 2026.
-6. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, “Deadline-Bound Finite-Object Delivery over Intermittent LEO Satellite Contact Plans under Residual-Service Accounting,” submitted to IEEE Transactions on Mobile Computing, June 2026.
-7. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, “Rain Rate Estimation Bounds and Weather-Adaptive Pilot Allocation for LEO Satellite ISAC,” submitted to IEEE Transactions on Wireless Communications, April 2026.
-8. H. Wang, O.T. Baydas, H. Cai, O.B. Akan, Deadline Feasibility of AI Background Workloads over LEO RF and Optical Links.
+1. H. Dong, U. Kahveci, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, “RainScout: Rain-Aware Satellite Selection for LEO Networks,” submitted to IEEE Transactions on Wireless Communications, December 2026.
+2. Z. Gong, Z. Liu, H. Wang, O. T. Baydas, L. Cao, X. Xu, and O. B. Akan, “StarMind: Challenges and Opportunities in Orbital Computing,” submitted to IEEE Communications Magazine, October 2026.
+3. O. T. Baydas, H. Wang, H. Dong, and O. B. Akan, “Scintillation Channel Neural Operator for Ionospheric Disturbances on Space-Earth Communication Links,” submitted to IEEE Transactions on Communications, October 2026.
+4. O. T. Baydas and O. B. Akan, “Resolution Blind Spots of Fourier Layers: Covert Poisoning and Information-Theoretic Limits of Validation,” submitted to IEEE Journal on Selected Areas in Information Theory, October 2026.
+5. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, “Active–Passive Spectrum Coexistence via Power Textures for Astronomical-Signal Identifiability,” submitted to IEEE Transactions on Wireless Communications, August 2026.
+6. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, “Fence-and-Flash: Sequential ISAC for Probabilistic LEO Debris Characterization over Inter-Satellite Links,” submitted to IEEE Transactions on Wireless Communications, August 2026.
+7. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, “Deadline-Bound Finite-Object Delivery over Intermittent LEO Satellite Contact Plans under Residual-Service Accounting,” submitted to IEEE Transactions on Mobile Computing, June 2026.
+8. H. Dong, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, “Rain Rate Estimation Bounds and Weather-Adaptive Pilot Allocation for LEO Satellite ISAC,” submitted to IEEE Transactions on Wireless Communications, April 2026.
+9. H. Wang, O.T. Baydas, H. Cai, O.B. Akan, Deadline Feasibility of AI Background Workloads over LEO RF and Optical Links.
 
 <br>
