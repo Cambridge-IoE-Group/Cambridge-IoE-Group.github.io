@@ -418,6 +418,7 @@ nav_order: 2
 
 <!-- Ordering: reverse-chronological by submission date (newest submissions at the top), mirroring the CXC publications page. -->
 <ol class="pubs" reversed>
+  <li>Z. Zhang, K. Li, H. Dong, H. Feng, X. Hu, A. K. Rajasekaran, X. Hu, and O. B. Akan, "Edge-Aware Physical-Consistency Graph Learning for False-State Detection in ISAC-Enabled UAV Swarms," submitted to <strong>IEEE Transactions on Mobile Computing</strong>, December 2026.</li>
   <li>H. Dong, U. Kahveci, H. Wang, H. Cai, O. T. Baydas, and O. B. Akan, "RainScout: Rain-Aware Satellite Selection for LEO Networks," submitted to <strong>IEEE Transactions on Wireless Communications</strong>, December 2026.</li>
   <li>D. Luan, C. Liang, J. Huang, Z. Lin, K. Meng, C.-X. Wang, J. Thompson, and O. B. Akan, "Hybrid Mamba-Attention Neural Architecture for Channel Estimation," submitted to <strong>IEEE Wireless Communications Letters</strong>, December 2026.</li>
   <li>K. Li, Z. Zhang, A. Pourkabirian, W. Ni, F. Dressler, and O. B. Akan, "Resilient Federated Learning for Distributed Agentic AI: A Survey and Research Agenda," submitted to <strong>Computer Networks</strong>, December 2026.</li>

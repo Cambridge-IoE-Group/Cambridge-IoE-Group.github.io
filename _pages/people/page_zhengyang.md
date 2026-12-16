@@ -46,10 +46,11 @@ Mr. Zhengyang Zhang joined the Centre for neXt Communications (CXC) as a PhD stu
 
 <h3>Submitted Papers</h3>
 
-1. K. Li, Z. Zhang, A. Pourkabirian, W. Ni, F. Dressler, and O. B. Akan, “Resilient Federated Learning for Distributed Agentic AI: A Survey and Research Agenda,” submitted to Computer Networks, December 2026.
-2. Z. Zhang and O. B. Akan, “Dual-Functional FMCW Waveform and Hybrid Beam Design for Terahertz Space Debris Sensing and Inter-Satellite Communications,” submitted to IEEE Transactions on Communications, November 2026.
-3. Z. Zhang and O. B. Akan, “A Robust THz Interface Docking Framework Based on Near-Field ISAC Sensing and Robotic Control,” submitted to IEEE Transactions on Mobile Computing, September 2026.
-4. Z. Zhang, H. Feng, P. Song, and O. B. Akan, “Channel Cognitive Twins: Fusing Physics-Informed Digital Twins for Proactive THz Links in 6G Non-Terrestrial Networks,” submitted to IEEE Transactions on Network Science and Engineering, March 2026.
+1. Z. Zhang, K. Li, H. Dong, H. Feng, X. Hu, A. K. Rajasekaran, X. Hu, and O. B. Akan, “Edge-Aware Physical-Consistency Graph Learning for False-State Detection in ISAC-Enabled UAV Swarms,” submitted to IEEE Transactions on Mobile Computing, December 2026.
+2. K. Li, Z. Zhang, A. Pourkabirian, W. Ni, F. Dressler, and O. B. Akan, “Resilient Federated Learning for Distributed Agentic AI: A Survey and Research Agenda,” submitted to Computer Networks, December 2026.
+3. Z. Zhang and O. B. Akan, “Dual-Functional FMCW Waveform and Hybrid Beam Design for Terahertz Space Debris Sensing and Inter-Satellite Communications,” submitted to IEEE Transactions on Communications, November 2026.
+4. Z. Zhang and O. B. Akan, “A Robust THz Interface Docking Framework Based on Near-Field ISAC Sensing and Robotic Control,” submitted to IEEE Transactions on Mobile Computing, September 2026.
+5. Z. Zhang, H. Feng, P. Song, and O. B. Akan, “Channel Cognitive Twins: Fusing Physics-Informed Digital Twins for Proactive THz Links in 6G Non-Terrestrial Networks,” submitted to IEEE Transactions on Network Science and Engineering, March 2026.
 
 
 <br>
