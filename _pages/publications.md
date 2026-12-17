@@ -38,6 +38,7 @@ nav_order: 2
 ## <span class="section-title" id="journal-papers">Journal Papers</span>
 
 <ol class="pubs" reversed>
+  <li>O. T. Baydas and O. B. Akan, "Resolution Blind Spots of Fourier Layers: Covert Poisoning and Information-Theoretic Limits of Validation," to appear in <strong>IEEE Journal on Selected Areas in Information Theory</strong>, December 2026.</li>
   <li>A. B. Kilic and O. B. Akan, "Acoustic, VOC, and Multimodal Stress Source Localization in the Internet of Plants," to appear in <strong>IEEE Transactions on Molecular, Biological, and Multi-Scale Communications</strong>, December 2026.</li>
   <li>H. Ni and O. B. Akan, "A Control-Referenced Tri-Channel OECT Receiver for Hybrid Molecular Communication Toward Brain Organoid Interfaces," to appear in <strong>IEEE Transactions on Molecular, Biological, and Multi-Scale Communications</strong>, December 2026.</li>
   <li>M. Sahin and O. B. Akan, "Low-Complexity Run-Length-Limited ISI-Mitigation (RLIM) Codes for Molecular Communication," <strong>IEEE Transactions on Molecular, Biological, and Multi-Scale Communications</strong> (Early Access), doi: 10.1109/TMBMC.2026.3760677, 2026.</li>
@@ -431,7 +432,6 @@ nav_order: 2
   <li>F. Merdan and O. B. Akan, "Digital Particle Communication under Flow: Frequency Analysis and Pulse Design," submitted to <strong>IEEE Transactions on Communications</strong>, October 2026.</li>
   <li>Z. Gong, Z. Liu, H. Wang, O. T. Baydas, L. Cao, X. Xu, and O. B. Akan, "StarMind: Challenges and Opportunities in Orbital Computing," submitted to <strong>IEEE Communications Magazine</strong>, October 2026.</li>
   <li>O. T. Baydas, H. Wang, H. Dong, and O. B. Akan, "Scintillation Channel Neural Operator for Ionospheric Disturbances on Space-Earth Communication Links," submitted to <strong>IEEE Transactions on Communications</strong>, October 2026.</li>
-  <li>O. T. Baydas and O. B. Akan, "Resolution Blind Spots of Fourier Layers: Covert Poisoning and Information-Theoretic Limits of Validation," submitted to <strong>IEEE Journal on Selected Areas in Information Theory</strong>, October 2026.</li>
   <li>K. Li, H. Cai, Z. Liu, Y. Li, J. Alcaraz Calero, W. Ni, F. Dressler, and O. B. Akan, "Byzantine-Resilient Federated Large Language Model via Hypergraph Message Passing," submitted to <strong>IEEE Transactions on Information Forensics and Security</strong>, October 2026.</li>
   <li>H. Wang, L. Cao, and O. B. Akan, "QoS-Aware Beamformer Selection for LEO Satellite Rainbow Uplinks," submitted to <strong>IEEE Transactions on Communications</strong>, October 2026.</li>
   <li>F. E. Bilgen and O. B. Akan, "EPR Count for Runtime Prediction in Distributed Quantum Computing," submitted to <strong>International Conference on Quantum Communications, Networking, and Computing (QCNC)</strong>, September 2026.</li>
