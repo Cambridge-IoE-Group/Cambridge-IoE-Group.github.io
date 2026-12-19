@@ -49,7 +49,7 @@ Caglar Koca joined the Centre for neXt Communications (CXC) as a PhD student in 
 
 <h3>Journal Papers</h3>
 
-11. C. Koca, M. Ozger, O. Cetinkaya, O. B. Akan, "Information-Theoretic Lifetime Maximization for IoBNT-Enabled Sensing," <strong>IEEE Transactions on Molecular, Biological, and Multi-Scale Communications</strong>, April 2025.
+11. C. Koca, M. Ozger, O. Cetinkaya, O. B. Akan, "Information-Theoretic Lifetime Maximization for IoBNT-Enabled Sensing," <strong>IEEE Transactions on Molecular, Biological, and Multi-Scale Communications</strong>, vol. 11, no. 4, pp. 509-514, December 2025.
 
 10. C. Koca, M. Civas, O. B. Akan, "Evolutionary Game Theoretic Resource Allocation Simulation for Molecular Communication", <strong>ITU Journal on Future and Evolving Technologies</strong>, vol. 2, no. 3, July 2021.
 

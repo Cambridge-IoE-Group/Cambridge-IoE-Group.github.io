@@ -37,8 +37,8 @@ Fatih Merdan completed his high school education at Kırıkkale Science High Sch
 
 <h3>Journal Papers</h3>
 
-1. F. Merdan and O. B. Akan, “Airborne Particle Communication Through Time-varying Diffusion-Advection Channels,” IEEE Transactions on Communications (Early Access), doi: 10.1109/TCOMM.2026.3752715, 2026.
-2. F. Merdan and O. B. Akan, “An Acoustic Communication Model in Plants,” IEEE Transactions on Molecular, Biological, and Multi-Scale Communications, vol. 12, pp. 777-788, 2026.
+1. F. Merdan and O. B. Akan, “Airborne Particle Communication Through Time-varying Diffusion-Advection Channels,” IEEE Transactions on Communications, vol. 74, pp. 16759-16772, November 2026.
+2. F. Merdan and O. B. Akan, “An Acoustic Communication Model in Plants,” IEEE Transactions on Molecular, Biological, and Multi-Scale Communications, vol. 12, pp. 777-788, July 2026.
 
 <br>
 

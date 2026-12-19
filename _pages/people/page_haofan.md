@@ -41,10 +41,10 @@ Haofan Dong joined the Centre for neXt Communications (CXC) at the University of
 1. H. Dong and O. B. Akan, “Fisher Information Limits of Satellite RF Fingerprint Identifiability for Authentication,” IEEE Transactions on Information Forensics and Security, vol. 21, pp. 9710-9722, November 2026.
 2. H. Dong, H. Wang, H. Cai, and O. B. Akan, “A reversed solar illumination dependence of unintended emission from Starlink Direct-to-Cell satellites at 72–234 MHz with the EDA2,” Publications of the Astronomical Society of Australia (PASA), vol. 43, pp. e111, September 2026.
 3. H. Wang, O. T. Baydas, H. Cai, H. Dong, and O. B. Akan, “Payload Deadline Proxy Characterization for Isolated Transfers over LEO RF and Optical Access Links,” IEEE Transactions on Aerospace and Electronic Systems, vol. 62, pp. 17856-17870, September 2026.
-4. H. Wang, H. Dong, H. Cai and O. B. Akan, “Risk-Aware Link Adaptation Architecture for Ka-Band LEO Downlinks Under Ionospheric Disturbances,” IEEE Transactions on Aerospace and Electronic Systems, vol. 62, pp. 13348-13360, 2026.
-5. O. T. Baydas, H. Dong, and O. B. Akan, “Symmetry Enforced Phase State Communication in Chiral Magnonics,” IEEE Communications Letters (Early Access), doi: 10.1109/LCOMM.2026.3709218, 2026.
-6. H. Dong and O. B. Akan, “Distortion Is Not Noise: On the Limits of the Kappa Model for Monostatic ISAC,” IEEE Wireless Communications Letters, vol. 15, pp. 3284-3288, 2026.
-7. H. Dong and O. B. Akan, “Performance Limits of Hardware-Constrained THz Inter-Satellite MIMO-ISAC Systems,” IEEE Transactions on Communications, vol. 74, pp. 7794-7807, 2026.
+4. H. Wang, H. Dong, H. Cai and O. B. Akan, “Risk-Aware Link Adaptation Architecture for Ka-Band LEO Downlinks Under Ionospheric Disturbances,” IEEE Transactions on Aerospace and Electronic Systems, vol. 62, pp. 13348-13360, June 2026.
+5. O. T. Baydas, H. Dong, and O. B. Akan, “Symmetry Enforced Phase State Communication in Chiral Magnonics,” IEEE Communications Letters, vol. 30, pp. 2446-2449, July 2026.
+6. H. Dong and O. B. Akan, “Distortion Is Not Noise: On the Limits of the Kappa Model for Monostatic ISAC,” IEEE Wireless Communications Letters, vol. 15, pp. 3284-3288, May 2026.
+7. H. Dong and O. B. Akan, “Performance Limits of Hardware-Constrained THz Inter-Satellite MIMO-ISAC Systems,” IEEE Transactions on Communications, vol. 74, pp. 7794-7807, April 2026.
 8. H. Dong and O. B. Akan, “Martian Dust Storm Detection with THz Opportunistic Integrated Sensing and Communication in the Internet of Space (IoS),” IEEE Internet of Things Journal, vol. 13, no. 1, pp. 582-594, January 2026.
 9. H. Dong and O. B. Akan, “DebriSense: THz-based Integrated Sensing and Communications (ISAC) for Debris Detection and Classification in the Internet of Space (IoS),” IEEE Transactions on Wireless Communications, vol. 24, no. 11, pp. 9282-9295, November 2025.
 
@@ -52,7 +52,7 @@ Haofan Dong joined the Centre for neXt Communications (CXC) at the University of
 
 <h3>Conference Papers</h3>
 
-1. H. Dong, H. Wang, H. Cai, and O. B. Akan, "Performance Bounds and Robust Filtering for LEO Inter-Satellite Synchronization under Cross-Epoch Doppler Coupling," in Proc. IEEE International Workshop on Signal Processing Advances in Wireless Communications (IEEE SPAWC), Athens, Greece, September 2026.
+1. H. Dong, H. Wang, H. Cai, and O. B. Akan, "Performance Bounds and Robust Filtering for LEO Inter-Satellite Synchronization under Cross-Epoch Doppler Coupling," in Proc. IEEE International Workshop on Signal Processing and Artificial Intelligence for Wireless Communications (IEEE SPAWC), Athens, Greece, September 2026.
 2. H. Dong and O. B. Akan, “Ku-Band Satellite Signals for Rain Rate Estimation: Performance Limits and 215-Link Validation,” in Proc. European Microwave Conference (EuMC), European Microwave Week, London, UK, October 2026.
 3. H. Dong and O. B. Akan, “Joint Range and Spin Rate Estimation of Tumbling Space Targets Using OFDM Radar,” in Proc. European Radar Conference (EuRAD), European Microwave Week, London, UK, October 2026.
 4. H. Cai, H. Dong, H. Wang, K. Li, S. Zou, and O. B. Akan, “Graph Representation-Based Model Poisoning on the Heterogeneous Internet of Agents,” in Proc. 22nd IEEE International Wireless Communications & Mobile Computing Conference (IWCMC), Shanghai, China, June 2026.
